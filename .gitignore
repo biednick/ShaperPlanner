@@ -1,0 +1,31 @@
+# ── Build output ──────────────────────────────────────────────────────────────
+bin/
+obj/
+
+# ── Publish output ────────────────────────────────────────────────────────────
+publish/
+**/publish/
+
+# ── Visual Studio ─────────────────────────────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ── Rider ─────────────────────────────────────────────────────────────────────
+.idea/
+*.sln.iml
+
+# ── NuGet ─────────────────────────────────────────────────────────────────────
+# Packages are restored automatically — never commit the packages folder
+packages/
+*.nupkg
+project.lock.json
+project.assets.json    # generated in obj/, listed here for clarity
+
+# ── OS artifacts ──────────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store
+.claude/
