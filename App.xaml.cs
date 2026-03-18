@@ -1,5 +1,5 @@
 using System.Windows;
 
-namespace ShaperCutDepth;
+namespace ShaperPlanner;
 
 public partial class App : Application { }

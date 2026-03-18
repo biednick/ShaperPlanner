@@ -5,7 +5,7 @@ using System.Windows.Media;
 using System.Windows.Shapes;
 using Microsoft.Win32;
 
-namespace ShaperCutDepth;
+namespace ShaperPlanner;
 
 public partial class MainWindow : Window
 {

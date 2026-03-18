@@ -4,8 +4,8 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
-    <AssemblyName>ShaperCutDepth</AssemblyName>
-    <RootNamespace>ShaperCutDepth</RootNamespace>
+    <AssemblyName>ShaperPlanner</AssemblyName>
+    <RootNamespace>ShaperPlanner</RootNamespace>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
