@@ -29,6 +29,8 @@ dotnet run
 
 Or open `ShaperCutDepth.sln` in Visual Studio 2022 and press F5.
 
+installer.iss is provided to create a Windows installer using [Inno Setup](https://jrsoftware.org/isdl.php). To create the installer, run `dotnet publish ShaperPlanner.csproj -c Release -r win-x64 --self-contained -p:PublishSingleFile=true 2>&1` from the root directory, open installer.iss in Inno Setup Compiler, then press Ctrl+F9. Run the installer created in Output/ to install ShaperPlanner. 
+
 ## Usage
 
 1. **Open** an SVG file via `File > Open` or `Ctrl+O`
